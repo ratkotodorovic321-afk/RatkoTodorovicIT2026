@@ -4,72 +4,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Ratko Todorović">
-    <meta name="description" content="Contact the creator of this Hollow Knight fan project. Send feedback, questions or suggestions about the website.">
-    <meta name="keywords" content="Hollow Knight contact, Hollow Knight website, contact page, fan project">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Hollow Knight | Contact">
-    <meta property="og:description" content="Get in touch with the creator of this Hollow Knight website project.">
-    <meta property="og:type" content="website">
+    <meta name="author" content="Ratko Todorovic">
+    <meta name="description" content="Contact page for a student website about Hollow Knight.">
+    <meta name="keywords" content="Hollow Knight, contact, Hallownest, indie game">
     <title>Contact | Hollow Knight</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    <header class="header">
-        <a href="index.html" class="logo">HOLLOW KNIGHT</a>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-        <nav class="navigation" id="navigation">
-            <a href="index.html">Home</a>
-            <a href="hallownest.html">Hallownest</a>
-            <a href="contact.html" class="active">Contact</a>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Hollow Knight</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hallownest.html">Hallownest</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="page-hero">
-            <div class="page-hero-content">
-                <p class="eyebrow">LET'S CONNECT</p>
-                <h1>Contact</h1>
-                <p>
-                    Have a question, suggestion or comment about this website?
-                    Use the form below to get in touch.
-                </p>
-            </div>
-        </section>
-
-        <section class="section contact-section">
-                <div class="contact-form-container">
-                    <h2>Send a Message</h2>
-                    <form id="contact-form">
-                        <label for="name">Your Name</label>
-                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
-
-                        <label for="email">Your Email</label>
-                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
-
-                        <label for="subject">Subject</label>
-                        <input type="text" id="subject" name="subject" placeholder="Enter the subject" required>
-
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="6" placeholder="Write your message" required></textarea>
-
-                        <button type="submit" class="primary-button">Send Message</button>
-                        <p id="form-status" class="form-status" aria-live="polite"></p>
-                    </form>
+    <main class="contact-page">
+        <section class="contact-section">
+            <h1>Send a Message</h1>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
                 </div>
-            </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
         </section>
     </main>
 
-    <footer class="footer">
-        <a href="index.html" class="footer-logo">HOLLOW KNIGHT</a>
-        <p>Thank you for visiting this Hollow Knight project.</p>
-        <p class="copyright">© 2026 Ratko Todorović</p>
+    <footer>
+        <p>© 2026 Ratko Todorovic</p>
     </footer>
 </body>
 </html>
