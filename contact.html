@@ -7,54 +7,71 @@
     <meta name="author" content="Ratko Todorovic">
     <meta name="description" content="Contact page for a student website about Hollow Knight.">
     <meta name="keywords" content="Hollow Knight, contact, Hallownest, indie game">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Hollow Knight | Contact">
+    <meta property="og:description" content="Send a message about the Hollow Knight project.">
+    <meta property="og:type" content="website">
     <title>Contact | Hollow Knight</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">Hollow Knight</a>
-            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="hallownest.html">Hallownest</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
-            </ul>
+    <header class="header">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a>
+            <a href="hallownest.html">Hallownest</a>
+            <a href="contact.html" class="active">Contact</a>
         </nav>
     </header>
 
-    <main class="contact-page">
-        <section class="contact-section">
-            <h1>Send a Message</h1>
-            <form id="contact-form">
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
+    <main>
+        <section class="section contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1>Send a Message</h1>
+                <p class="section-intro">
+                    Have a question or something to share about Hollow Knight?
+                    Use the form below to send a message.
+                </p>
+            </div>
 
-                <div class="form-group">
-                    <label for="email">Your Email</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
+            <div class="contact-form-container">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
 
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject" required>
-                </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
 
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="6" required></textarea>
-                </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
 
-                <button type="submit" class="submit-button">Send Message</button>
-            </form>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="7" required></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-button">Send Message</button>
+                    <p id="form-status" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>© 2026 Ratko Todorovic</p>
+    <footer class="footer">
+        <p class="copyright">© 2026 Ratko Todorović</p>
     </footer>
 </body>
 </html>
+
