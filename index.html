@@ -4,18 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Ratko Todorovic">
-    <title>Moj prvi sajt</title>
-    <meta name="description" content="Opis mog prvog web sajta.">
+
+    <meta name="author" content="Ratko Todorović">
+    <meta name="description" content="Hollow Knight - vodič kroz misteriozni svet Hallownest, likove, priču i avanturu ove popularne igre.">
+    <meta name="keywords" content="Hollow Knight, Hallownest, Knight, indie igra, Metroidvania, likovi Hollow Knight">
+
+    <title>Hollow Knight - Vodič kroz Hallownest</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Dobrodošli na moj sajt!</h1>
-    <p>Ovo je početna stranica mog projekta.</p>
+    <header>
+        <div class="logo">HOLLOW KNIGHT</div>
+
+        <nav>
+            <a href="#pocetna">Početna</a>
+            <a href="#igra">O igri</a>
+            <a href="#svet">Hallownest</a>
+            <a href="#likovi">Likovi</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="pocetna" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">DOBRODOŠLI U HALLOWNEST</p>
+
+                <h1>Hollow Knight</h1>
+
+                <p>
+                    Istraži misteriozno podzemno kraljevstvo,
+                    upoznaj njegove stanovnike i otkrij tajne
+                    koje krije svet Hallownest.
+                </p>
+
+                <a href="#igra" class="hero-button">ISTRAŽI SVET</a>
+            </div>
+        </section>
+
+        <section id="igra" class="section">
+            <h2>O igri Hollow Knight</h2>
+
+            <p>
+                Hollow Knight je akciona avanturistička igra
+                u kojoj igrač istražuje ogromno podzemno
+                kraljevstvo Hallownest. Igra kombinuje
+                istraživanje, borbu, platforming i otkrivanje
+                misteriozne priče.
+            </p>
+        </section>
+
+        <section id="svet" class="section">
+            <h2>Svet Hallownest</h2>
+
+            <p>
+                Hallownest je nekada bilo veliko i uspešno
+                kraljevstvo nastanjeno insektima. Njegove
+                pećine, gradovi i zaboravljene oblasti kriju
+                brojne tajne, opasnosti i tragove prošlosti.
+            </p>
+        </section>
+
+        <section id="likovi" class="section">
+            <h2>Likovi</h2>
+
+            <div class="character-container">
+
+                <article class="character-card">
+                    <h3>The Knight</h3>
+                    <p>
+                        Glavni junak igre koji istražuje
+                        Hallownest i suočava se sa njegovim
+                        opasnostima.
+                    </p>
+                </article>
+
+                <article class="character-card">
+                    <h3>Hornet</h3>
+                    <p>
+                        Tajanstvena ratnica koja ima važnu
+                        ulogu u svetu Hollow Knight.
+                    </p>
+                </article>
+
+                <article class="character-card">
+                    <h3>The Pale King</h3>
+                    <p>
+                        Nekadašnji vladar Hallownesta i
+                        značajna figura u istoriji kraljevstva.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
 
     <footer>
-        © 2026 Ratko Todorovic
+        <p>© 2025 Ratko Todorović</p>
+        <p>Hollow Knight - Fan sajt napravljen u edukativne svrhe.</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
