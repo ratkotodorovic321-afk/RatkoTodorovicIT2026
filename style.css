@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
 
 :root {
@@ -116,45 +117,6 @@ a {
     object-fit: cover;
     opacity: 0.48;
     z-index: 0;
-}
-
-.hero::before,
-.page-hero::before {
-    content: "";
-    position: absolute;
-    width: 420px;
-    height: 420px;
-    right: 12%;
-    top: 15%;
-    border: 1px solid rgba(169, 200, 216, 0.2);
-    border-radius: 50%;
-    box-shadow: 0 0 80px rgba(115, 164, 190, 0.12);
-    z-index: 1;
-    pointer-events: none;
-}
-
-.hero::after,
-.page-hero::after {
-    content: "H";
-    position: absolute;
-    right: 18%;
-    top: 12%;
-    font-family: "Cinzel", serif;
-    font-size: 24rem;
-    line-height: 1;
-    color: rgba(169, 200, 216, 0.055);
-    z-index: 1;
-    pointer-events: none;
-}
-
-.hero::before,
-.page-hero::before {
-    border-color: rgba(220, 235, 245, 0.18);
-}
-
-.hero-content,
-.page-hero-content {
-    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
 }
 
 .eyebrow {
@@ -357,14 +319,6 @@ h3 {
     border: 1px solid var(--border);
     transition: transform 0.3s ease, border-color 0.3s ease;
     overflow: hidden;
-}
-
-.location-card:hover,
-.character-card:hover,
-.feature-card:hover,
-.image-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--accent);
 }
 
 .card-image {
@@ -574,16 +528,6 @@ h3 {
     .image-gallery {
         grid-template-columns: repeat(2, 1fr);
     }
-
-    .hero::before,
-    .page-hero::before {
-        right: -15%;
-    }
-
-    .hero::after,
-    .page-hero::after {
-        right: 0;
-    }
 }
 
 @media (max-width: 600px) {
@@ -626,21 +570,6 @@ h3 {
     .hero h1,
     .page-hero h1 {
         font-size: 2.6rem;
-    }
-
-    .hero::before,
-    .page-hero::before {
-        width: 260px;
-        height: 260px;
-        top: 45%;
-        right: -25%;
-    }
-
-    .hero::after,
-    .page-hero::after {
-        font-size: 15rem;
-        top: 40%;
-        right: -5%;
     }
 
     .section {
