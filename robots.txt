@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+sitemap:https://ratkotodorovic321-afk.github.io/RatkoTodorovicIT2026/sitemap.xml
