@@ -602,4 +602,42 @@ h3 {
     .footer {
         padding: 40px 7%;
     }
+    
+    .facebook-share-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 35px auto;
+    padding: 22px;
+    width: fit-content;
+    min-width: 220px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .facebook-share-container .fb-share-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    }
+
+    .facebook-share-container a {
+    display: inline-block;
+    padding: 12px 28px;
+    background: var(--accent);
+    color: #101923;
+    border: 1px solid var(--accent);
+    font-family: "Inter", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .facebook-share-container a:hover {
+    background: #d0e3ed;
+    transform: translateY(-3px);
+    }
 }
